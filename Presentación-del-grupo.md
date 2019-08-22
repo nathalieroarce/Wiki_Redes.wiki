@@ -1,4 +1,4 @@
 ### Autores 
 * Nathalie Rojas Arce
-* Génesis Ulate
-* Bryan 
+* Génesis Ulate Retana
+* Bryan Hernández Arguello
