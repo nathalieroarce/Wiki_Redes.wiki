@@ -16,5 +16,5 @@ Para ejemplificar los diferentes algoritmos de enrutamiento se configuró una re
    * Router1 GigabitEthernet0/0: IP Address 10.12.1.0 y Subnet Mask 255.0.0.0 
    * Router1 GigabitEthernet0/1: IP Address 192.168.2.1 y Subnet Mask 255.255.255.0
 
-## Configuración del algoritmo OSPF
-## Configuración del algoritmo ISPG
+### Configuración del algoritmo OSPF
+### Configuración del algoritmo IGRP
