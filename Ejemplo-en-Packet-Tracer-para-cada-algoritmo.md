@@ -11,12 +11,10 @@ Para ejemplificar los diferentes algoritmos de enrutamiento se configuró una re
    * Switch1: IP Address: 192.168.2.0
 
 3. Routers
-   * Router0: 
-         *  GigabitEthernet0/0: IP Address 192.168.1.1 y Subnet Mask 255.255.255.0
-         *  GigabitEthernet0/1: IP Address 10.12.1.0 y Subnet Mask 255.0.0.0
-   * Router1: 
-         *  GigabitEthernet0/0: IP Address 10.12.1.0 y Subnet Mask 255.0.0.0 
-         *  GigabitEthernet0/1: IP Address 192.168.2.1 y Subnet Mask 255.255.255.0
+   * Router0 GigabitEthernet0/0: IP Address 192.168.1.1 y Subnet Mask 255.255.255.0
+   * Router0 GigabitEthernet0/1: IP Address 10.12.1.0 y Subnet Mask 255.0.0.0
+   * Router1 GigabitEthernet0/0: IP Address 10.12.1.0 y Subnet Mask 255.0.0.0 
+   * Router1 GigabitEthernet0/1: IP Address 192.168.2.1 y Subnet Mask 255.255.255.0
 
 
 
