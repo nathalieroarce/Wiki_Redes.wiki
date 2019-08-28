@@ -19,8 +19,9 @@ Para ejemplificar los diferentes algoritmos de enrutamiento se configuró una re
 ### Configuración del algoritmo OSPF
 La configuración del enrutamiento OSPF debe realizarse mediante la consola CLI de cada uno de los routers que se encuentra en la red, una vez ahí se deben digitar los siguientes comandos:
 
-`Router>en
-Router#conf t
+`
+Router>en                                                                                                                                                                                                                                             
+Router#conf t                                        
 Enter configuration commands, one per line.  End with CNTL/Z.
 Router(config)#router ospf 1
 Router(config-router)#network 192.168.0.1 0.0.0.255 area 0
