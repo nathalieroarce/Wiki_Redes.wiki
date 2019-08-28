@@ -23,6 +23,9 @@ agregado o eliminación de una red, OSPF debería permanecer muy tranquila. Cual
 cambio que ocurra se comunica a través de los paquetes de estado de link, y el algoritmo
 Dijkstra se recalcula para encontrar la trayectoria más corta.
 
+# Ejemplo de implementación para el protocolo IGRP
 
+IGRP (Interior Gateway Routing Protocol) es un protocolo de enrutamiento de pasarela interior de vector de distancia, cabe mencionar que este protocolo se considera obsoleto ya que la versión mejorada es EIGRP el cual salio cómo solucion a ciertas deficiencias que presentaba el protocolo en estudio.
 
+Dicho lo anterior vamos al ejemplo...
 
