@@ -36,7 +36,7 @@ Router(config)#exit
 
 ***
 
-Configuración del algoritmo IGRP
+Configuración del algoritmo EIGRP
 
 ***
 
@@ -45,9 +45,9 @@ Al igual que la configuración del enrutamiento anterior, este debe realizarse p
 Router>en                                                                                                                                                                                                                                            
 Router#conf t                                        
 Enter configuration commands, one per line.  End with CNTL/Z.
-Router(config)#router igrp <process-id>
-Router(config-router)#network < ip address> 
-Router(config-router)#network < ip address> 
+Router(config)#router eigrp <process-id>
+Router(config-router)#network < ip address> <wild cardmask>
+Router(config-router)#network < ip address> <wild cardmask>
 Router(config-router)#exit
 Router(config)#exit
 
